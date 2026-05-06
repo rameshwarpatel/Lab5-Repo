@@ -83,6 +83,7 @@ LOCK_TABLE=csdo1010-lab05-tflock
 # Policy names
 POLICY_EC2=TF-Lab05-EC2
 POLICY_VPC=TF-Lab05-VPCManage
+POLICY_BACKEND=TF-Lab05-S3
 ```
 
 `RANDOM_SEED` is used to generate a unique S3 bucket name because S3 bucket names are globally unique. The backend variables define where Terraform state is stored and how it is organized. The policy name variables standardize IAM policy creation and make attachment steps consistent.
