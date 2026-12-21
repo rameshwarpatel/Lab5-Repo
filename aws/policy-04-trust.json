@@ -13,10 +13,10 @@
         },
         "StringLike": {
           "token.actions.githubusercontent.com:sub": [
-            "repo:YorkU-SCS-Cloud-Ops/CSDO1010_DevOps_ToolChain_Lab05_Continuous_Integration_with_GitHub_Actions:environment:Lab05",
-            "repo:YorkU-SCS-Cloud-Ops/CSDO1010_DevOps_ToolChain_Lab05_Continuous_Integration_with_GitHub_Actions:ref:refs/heads/main",
-            "repo:YorkU-SCS-Cloud-Ops/CSDO1010_DevOps_ToolChain_Lab05_Continuous_Integration_with_GitHub_Actions:ref:refs/tags/*",
-            "repo:YorkU-SCS-Cloud-Ops/CSDO1010_DevOps_ToolChain_Lab05_Continuous_Integration_with_GitHub_Actions:pull_request"
+            "repo:Lab5-Repo:environment:Lab05",
+            "repo:Lab5-Repo:ref:refs/heads/main",
+            "repo:Lab5-Repo:ref:refs/tags/*",
+            "repo:Lab5-Repo:pull_request"
           ]
         }
       }
